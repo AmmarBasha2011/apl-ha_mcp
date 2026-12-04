@@ -1,0 +1,20 @@
+{
+  "name": "ha_mcp",
+  "package": "ha-mcp",
+  "version": "1.0.0",
+  "title": "مكتبة ha_mcp — مكتبة ha_mcp للغة APL للغة APL",
+  "description": "مكتبة ha_mcp للغة APL. كلمات عربية للغة APL تلف حزمة ha_mcp.",
+  "entry": "ha_mcp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ha-mcp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ha_mcp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ha_mcp"
+}
